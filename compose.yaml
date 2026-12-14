@@ -1,0 +1,44 @@
+services:
+  db:
+    image: mariadb:11.4
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_bin", "--default-time-zone=+00:00", "--transaction-isolation=READ-COMMITTED"]
+    environment:
+      MARIADB_USER: ${MARIADB_USER:-sapo}
+      MARIADB_PASSWORD: ${MARIADB_PASSWORD:?Run the installation script first}
+      MARIADB_DATABASE: ${MARIADB_DATABASE:-sapo}
+      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD:?Run the installation script first}
+    ports: ["127.0.0.1:${SAPO_DB_PORT:-3306}:3306"]
+    volumes: ["mariadb_data:/var/lib/mysql"]
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  migrate:
+    build: ./backend
+    environment:
+      DATABASE_URL: mariadb+pymysql://${MARIADB_USER:-sapo}:${MARIADB_PASSWORD}@db:3306/${MARIADB_DATABASE:-sapo}?charset=utf8mb4
+    command: ["sh", "-c", "alembic upgrade head && python -m app.modules.maturity.seed"]
+    depends_on:
+      db: {condition: service_healthy}
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: mariadb+pymysql://${MARIADB_USER:-sapo}:${MARIADB_PASSWORD}@db:3306/${MARIADB_DATABASE:-sapo}?charset=utf8mb4
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      MATURITY_ONLY: ${MATURITY_ONLY:-true}
+    ports: ["127.0.0.1:${SAPO_API_PORT:-8000}:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/v1/health/ready')"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+  frontend:
+    build: ./frontend
+    ports: ["127.0.0.1:${SAPO_WEB_PORT:-5173}:80"]
+    depends_on:
+      backend: {condition: service_healthy}
+volumes:
+  mariadb_data:

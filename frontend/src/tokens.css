@@ -1,0 +1,8 @@
+/* SAPO visual tokens: see docs/BRAND.md */
+:root {
+  --brand-950:#102e27; --brand-800:#164b3b; --brand-600:#26735b;
+  --accent-400:#c5ef6b; --canvas:#f4f7f3; --surface:#ffffff;
+  --text:#18382e; --muted:#52665b; --border:#dce5da;
+  --success:#267047; --warning:#8a5700; --danger:#b23838; --info:#245e96;
+  --radius:16px; --space:8px;
+}

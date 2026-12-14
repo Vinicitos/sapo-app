@@ -1,0 +1,31 @@
+import { expect, it, vi, afterEach } from 'vitest';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { hasAnswers, maturityPage, AssessmentWelcome } from './MaturityHome';
+import { I18n } from './i18n';
+afterEach(()=>vi.unstubAllGlobals());
+it('requires all saved answers and permits only the library before completion',()=>{
+ expect(hasAnswers(null)).toBe(false);
+ for (const answered of [0,1,72]) expect(hasAnswers({id:1,title:'',framework_id:1,status:'in_progress',revision:1,answered,total:73})).toBe(false);
+ expect(hasAnswers({id:1,title:'',framework_id:1,status:'in_progress',revision:1,answered:73,total:73})).toBe(true);
+ for(const hash of ['', '#inicio', '#usuarios', '#planejamento', '#phishing']) expect(maturityPage(hash,false)).toBe('assessment');
+ expect(maturityPage('#biblioteca/pt-getting-started',false)).toBe('library');
+ expect(maturityPage('#inicio',true)).toBe('home');
+ expect(maturityPage('',true)).toBe('home');
+ expect(maturityPage('#avaliacao',true)).toBe('assessment');
+ expect(maturityPage('#campanhas',false)).toBe('assessment');
+ expect(maturityPage('#campanhas',true)).toBe('campaigns');
+ expect(maturityPage('#usuarios',true)).toBe('assessment');
+ for(const hash of ['#resultados','#plano-acao','#evolucao']) expect(maturityPage(hash,false)).toBe('assessment');
+ expect(maturityPage('#resultados',true)).toBe('home');
+ expect(maturityPage('#plano-acao',true)).toBe('actions');
+ expect(maturityPage('#evolucao',true)).toBe('evolution');
+});
+it.each(['pt-BR','en'])('shows a focused bento starting point in %s',language=>{
+ vi.stubGlobal('localStorage',{getItem:()=>language});
+ const markup=renderToStaticMarkup(<I18n><AssessmentWelcome company="Example company" busy={false} start={()=>{}}/></I18n>);
+ expect(markup).toContain('bento-grid');
+ expect(markup).toContain('73');
+ expect(markup).toContain(language==='en' ? 'Start assessment' : 'Iniciar avaliação');
+ expect(markup).toContain('href="#biblioteca"');
+ expect(markup).not.toContain('href="#planejamento"');
+});

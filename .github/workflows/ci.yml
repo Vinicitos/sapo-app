@@ -1,0 +1,51 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      mariadb:
+        image: mariadb:11.4
+        env: {MARIADB_USER: sapo, MARIADB_PASSWORD: sapo, MARIADB_DATABASE: sapo, MARIADB_ROOT_PASSWORD: ci-root-only}
+        ports: ["3306:3306"]
+        options: --health-cmd "healthcheck.sh --connect --innodb_initialized" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DATABASE_URL: mariadb+pymysql://sapo:sapo@localhost:3306/sapo?charset=utf8mb4
+      TEST_DATABASE_URL: mariadb+pymysql://sapo:sapo@localhost:3306/sapo?charset=utf8mb4
+      TEST_AUTH_DATABASE_URL: mariadb+pymysql://sapo:sapo@localhost:3306/sapo?charset=utf8mb4
+    defaults:
+      run: {working-directory: backend}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.13'}
+      - name: Match local MariaDB configuration
+        run: >-
+          docker exec -e MYSQL_PWD=ci-root-only ${{ job.services.mariadb.id }}
+          mariadb -u root -e "ALTER DATABASE sapo CHARACTER SET utf8mb4 COLLATE utf8mb4_bin; SET GLOBAL tx_isolation='READ-COMMITTED';"
+      - run: pip install -r requirements.lock
+      - run: pip install --no-deps -e ".[dev]"
+      - run: ruff check .
+      - run: pytest
+      - run: alembic upgrade head
+      - run: alembic check
+      - run: alembic downgrade base
+      - run: alembic upgrade head
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run: {working-directory: frontend}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: '22'}
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+  operations:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Backup and restore in a disposable installation
+        shell: pwsh
+        run: ./operations/Test-Operations.ps1

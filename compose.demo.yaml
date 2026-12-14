@@ -1,0 +1,6 @@
+services:
+  migrate:
+    environment:
+      SAPO_DEMO: "true"
+      SAPO_DEMO_PASSWORD: ${SAPO_DEMO_PASSWORD:?Run Start-Demo.ps1 first}
+    command: ["sh", "-c", "alembic upgrade head && python -m app.demo"]

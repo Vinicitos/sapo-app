@@ -1,0 +1,297 @@
+{
+  "version": "local-actions-v1",
+  "titles": {
+    "1.1": {
+      "pt": "Criar ou formalizar a política de conscientização",
+      "en": "Create or formalize the awareness policy"
+    },
+    "1.1.1": {
+      "pt": "Definir objetivos claros na política",
+      "en": "Define clear policy objectives"
+    },
+    "1.1.2": {
+      "pt": "Prever treinamentos obrigatórios na política",
+      "en": "Provide for mandatory training in the policy"
+    },
+    "1.1.3": {
+      "pt": "Prever múltiplos formatos de conscientização",
+      "en": "Provide for multiple awareness formats"
+    },
+    "1.1.4": {
+      "pt": "Definir critérios de acompanhamento na política",
+      "en": "Define monitoring criteria in the policy"
+    },
+    "1.1.5": {
+      "pt": "Definir os públicos da política",
+      "en": "Define the policy audiences"
+    },
+    "1.1.6": {
+      "pt": "Prever treinamento contínuo sobre a PSI",
+      "en": "Provide for ongoing security policy training"
+    },
+    "1.2": {
+      "pt": "Integrar o programa aos processos das áreas",
+      "en": "Integrate the program with departmental processes"
+    },
+    "1.2.1": {
+      "pt": "Integrar conscientização aos processos de RH",
+      "en": "Integrate awareness with HR processes"
+    },
+    "1.2.2": {
+      "pt": "Alinhar campanhas com Comunicação Interna",
+      "en": "Coordinate campaigns with Internal Communications"
+    },
+    "1.2.3": {
+      "pt": "Envolver gestores e áreas de negócio",
+      "en": "Involve managers and business departments"
+    },
+    "1.2.4": {
+      "pt": "Alinhar o programa aos processos corporativos",
+      "en": "Align the program with corporate processes"
+    },
+    "1.3": {
+      "pt": "Estabelecer um processo de melhoria contínua",
+      "en": "Establish a continuous improvement process"
+    },
+    "1.3.1": {
+      "pt": "Converter resultados em planos de ação",
+      "en": "Turn results into action plans"
+    },
+    "1.3.2": {
+      "pt": "Documentar e reutilizar lições aprendidas",
+      "en": "Document and reuse lessons learned"
+    },
+    "1.3.3": {
+      "pt": "Revisar periodicamente a efetividade do programa",
+      "en": "Review program effectiveness regularly"
+    },
+    "1.4": {
+      "pt": "Definir papéis e responsabilidades",
+      "en": "Define roles and responsibilities"
+    },
+    "1.4.1": {
+      "pt": "Formalizar o responsável pelo programa",
+      "en": "Appoint a program owner"
+    },
+    "1.4.2": {
+      "pt": "Comunicar as responsabilidades das áreas",
+      "en": "Communicate departmental responsibilities"
+    },
+    "1.4.3": {
+      "pt": "Documentar a matriz RACI",
+      "en": "Document the RACI matrix"
+    },
+    "2.1": {
+      "pt": "Reforçar a consciência e as práticas seguras",
+      "en": "Strengthen awareness and safe practices"
+    },
+    "2.1.1": {
+      "pt": "Desenvolver conhecimentos básicos de segurança",
+      "en": "Develop basic security knowledge"
+    },
+    "2.1.2": {
+      "pt": "Reforçar boas práticas de segurança no cotidiano",
+      "en": "Reinforce everyday security practices"
+    },
+    "2.1.3": {
+      "pt": "Relacionar segurança aos objetivos do negócio",
+      "en": "Connect security with business objectives"
+    },
+    "2.1.4": {
+      "pt": "Orientar como agir em situações suspeitas",
+      "en": "Explain how to respond to suspicious situations"
+    },
+    "2.2": {
+      "pt": "Ampliar o engajamento no programa",
+      "en": "Increase program engagement"
+    },
+    "2.2.1": {
+      "pt": "Estimular a participação nos treinamentos",
+      "en": "Encourage training participation"
+    },
+    "2.2.2": {
+      "pt": "Estimular a interação com as campanhas",
+      "en": "Encourage interaction with campaigns"
+    },
+    "2.3": {
+      "pt": "Fortalecer a cultura de reporte",
+      "en": "Strengthen the reporting culture"
+    },
+    "2.3.1": {
+      "pt": "Ensinar como e onde reportar incidentes",
+      "en": "Explain how and where to report incidents"
+    },
+    "2.3.2": {
+      "pt": "Promover um ambiente seguro para reportar",
+      "en": "Promote a safe environment for reporting"
+    },
+    "2.3.3": {
+      "pt": "Incentivar o reporte de situações suspeitas",
+      "en": "Encourage reporting suspicious situations"
+    },
+    "2.3.4": {
+      "pt": "Divulgar canais e procedimentos de reporte",
+      "en": "Communicate reporting channels and procedures"
+    },
+    "2.3.5": {
+      "pt": "Dar retorno aos colaboradores após reportes",
+      "en": "Give employees feedback after reports"
+    },
+    "3.1": {
+      "pt": "Revisar a gestão do risco humano e sua ferramenta",
+      "en": "Review human risk management and its tool"
+    },
+    "3.1.1": {
+      "pt": "Definir metas de risco, phishing e treinamento",
+      "en": "Define risk, phishing and training targets"
+    },
+    "3.1.2": {
+      "pt": "Identificar grupos que precisam de apoio adicional",
+      "en": "Identify groups needing additional support"
+    },
+    "3.1.3": {
+      "pt": "Acompanhar a evolução do risco humano",
+      "en": "Monitor changes in human risk"
+    },
+    "3.1.4": {
+      "pt": "Definir limites aceitáveis de risco humano",
+      "en": "Define acceptable human risk thresholds"
+    },
+    "3.2": {
+      "pt": "Estruturar campanhas recorrentes de phishing",
+      "en": "Structure recurring phishing campaigns"
+    },
+    "3.2.1": {
+      "pt": "Planejar o calendário de simulações",
+      "en": "Plan the simulation schedule"
+    },
+    "3.2.2": {
+      "pt": "Diversificar os cenários de phishing",
+      "en": "Diversify phishing scenarios"
+    },
+    "3.2.3": {
+      "pt": "Ajustar a complexidade das simulações",
+      "en": "Adjust simulation complexity"
+    },
+    "3.2.4": {
+      "pt": "Usar resultados de phishing para ajustar o programa",
+      "en": "Use phishing results to adjust the program"
+    },
+    "3.2.5": {
+      "pt": "Oferecer apoio educativo após simulações",
+      "en": "Provide educational support after simulations"
+    },
+    "3.2.6": {
+      "pt": "Revisar a automação das campanhas na ferramenta",
+      "en": "Review campaign automation in the tool"
+    },
+    "3.3": {
+      "pt": "Estruturar treinamentos orientados ao risco",
+      "en": "Structure risk-based training"
+    },
+    "3.3.1": {
+      "pt": "Planejar o calendário de treinamentos",
+      "en": "Plan the training schedule"
+    },
+    "3.3.2": {
+      "pt": "Direcionar treinamentos conforme o público",
+      "en": "Tailor training to its audience"
+    },
+    "3.3.3": {
+      "pt": "Acompanhar conclusão e desempenho nos treinamentos",
+      "en": "Monitor training completion and performance"
+    },
+    "3.3.4": {
+      "pt": "Incluir conscientização no onboarding",
+      "en": "Include awareness in onboarding"
+    },
+    "3.3.5": {
+      "pt": "Criar treinamento sobre a PSI",
+      "en": "Create security policy training"
+    },
+    "3.4": {
+      "pt": "Revisar a gestão de usuários e grupos na ferramenta",
+      "en": "Review user and group management in the tool"
+    },
+    "3.4.1": {
+      "pt": "Revisar cadastro e sincronização dos usuários",
+      "en": "Review user registration and synchronization"
+    },
+    "3.4.2": {
+      "pt": "Segmentar as áreas em grupos",
+      "en": "Segment departments into groups"
+    },
+    "3.4.3": {
+      "pt": "Revisar grupos dinâmicos por perfil e risco",
+      "en": "Review dynamic groups by profile and risk"
+    },
+    "3.4.4": {
+      "pt": "Criar um grupo direcionado às lideranças",
+      "en": "Create a group for leadership"
+    },
+    "4.1": {
+      "pt": "Definir e acompanhar métricas do programa",
+      "en": "Define and monitor program metrics"
+    },
+    "4.1.1": {
+      "pt": "Definir métricas de efetividade",
+      "en": "Define effectiveness metrics"
+    },
+    "4.1.2": {
+      "pt": "Estabelecer revisões periódicas das métricas",
+      "en": "Establish regular metric reviews"
+    },
+    "4.1.3": {
+      "pt": "Usar indicadores nas decisões do programa",
+      "en": "Use indicators in program decisions"
+    },
+    "4.2": {
+      "pt": "Estruturar métricas de phishing",
+      "en": "Structure phishing metrics"
+    },
+    "4.2.1": {
+      "pt": "Acompanhar taxas de clique e reporte",
+      "en": "Monitor click and reporting rates"
+    },
+    "4.2.2": {
+      "pt": "Analisar resultados por área e perfil",
+      "en": "Analyze results by department and profile"
+    },
+    "4.2.3": {
+      "pt": "Acompanhar a evolução das métricas de phishing",
+      "en": "Monitor changes in phishing metrics"
+    },
+    "4.3": {
+      "pt": "Estruturar métricas dos treinamentos",
+      "en": "Structure training metrics"
+    },
+    "4.3.1": {
+      "pt": "Acompanhar a taxa de conclusão dos treinamentos",
+      "en": "Monitor training completion rates"
+    },
+    "4.3.2": {
+      "pt": "Monitorar o aproveitamento nos treinamentos",
+      "en": "Monitor training performance"
+    },
+    "4.3.3": {
+      "pt": "Usar resultados para ajustar conteúdo e estratégia",
+      "en": "Use results to adjust content and strategy"
+    },
+    "4.4": {
+      "pt": "Envolver as partes interessadas",
+      "en": "Involve stakeholders"
+    },
+    "4.4.1": {
+      "pt": "Consolidar indicadores em relatórios",
+      "en": "Consolidate indicators in reports"
+    },
+    "4.4.2": {
+      "pt": "Compartilhar métricas com a liderança",
+      "en": "Share metrics with leadership"
+    },
+    "4.4.3": {
+      "pt": "Demonstrar evolução e valor do programa",
+      "en": "Demonstrate program progress and value"
+    }
+  }
+}

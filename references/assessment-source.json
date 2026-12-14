@@ -1,0 +1,977 @@
+{
+  "source_sha256": "d259b407b31a0869f6d5a368b84d3fbb04713147a20962376b20b88d438d922e",
+  "status": "reference_only_not_approved",
+  "domains": [
+    {
+      "name": "Governança",
+      "questions": [
+        {
+          "code": "1.1",
+          "text": "Existe uma política formal de Conscientização em Segurança da Informação?",
+          "description": "Avalia se existe uma política formal de conscientização em segurança da informação que estabelece diretrizes, objetivos, responsabilidades e requisitos do programa.",
+          "source": "Governança!D11",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "1.1.1",
+          "text": "A política define objetivos claros para conscientização?",
+          "description": "Verifica se a política define objetivos claros e mensuráveis para o programa de conscientização em segurança da informação.",
+          "source": "Governança!D12",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.1.2",
+          "text": "A política autoriza a realização de treinamentos obrigatórios de segurança da informação, periódicos ou sob demanda?",
+          "description": "Avalia se a política autoriza a realização de treinamentos obrigatórios de segurança da informação, sejam periódicos ou sob demanda.",
+          "source": "Governança!D13",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.1.3",
+          "text": "A política prevê o uso de múltiplos formatos de conscientização, como: simulações de phishing, testes e quizzes e treinamentos online?",
+          "description": "Verifica se a política prevê o uso de múltiplos formatos de conscientização, como simulações de phishing, testes, quizzes e treinamentos online.",
+          "source": "Governança!D14",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.1.4",
+          "text": "A política descreve critérios gerais de acompanhamento, como: participação, taxa de clique, taxa de reporte?",
+          "description": "Avalia se a política descreve critérios gerais de acompanhamento, como participação, taxa de clique e taxa de reporte.",
+          "source": "Governança!D15",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.1.5",
+          "text": "A política define quais públicos estão sujeitos às ações de conscientização?",
+          "description": "Verifica se a política define quais públicos estão sujeitos às ações de conscientização em segurança da informação.",
+          "source": "Governança!D16",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.1.6",
+          "text": "A política prevê o treinamento continuo dos colaboradores sobre a Política de Segurança da Informação?",
+          "description": "Avalia se a política estabelece a realização de treinamento contínuo dos colaboradores sobre a Política de Segurança da Informação.",
+          "source": "Governança!D17",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.2",
+          "text": "O programa está integrado ao processos de outras areas?",
+          "description": "Verifica se o programa de conscientização está integrado aos processos de outras áreas da organização.",
+          "source": "Governança!D18",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "1.2.1",
+          "text": "O programa de conscientização está integrado aos processos de RH, como onboarding, treinamentos obrigatórios e reciclagens.",
+          "description": "Avalia se o programa de conscientização está integrado aos processos de Recursos Humanos, como onboarding e treinamentos periódicos.",
+          "source": "Governança!D19",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.2.2",
+          "text": "Há integração com a Comunicação Interna para divulgação de campanhas, alertas e mensagens de conscientização.",
+          "description": "Verifica se o programa conta com apoio da Comunicação Interna para divulgação de campanhas e mensagens de conscientização.",
+          "source": "Governança!D20",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.2.3",
+          "text": "As áreas de negócio e gestores participam ou são envolvidas na definição e reforço das ações de conscientização.",
+          "description": "Avalia se as áreas de negócio e seus gestores são envolvidos no reforço das ações de conscientização em segurança da informação.",
+          "source": "Governança!D21",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.2.4",
+          "text": "O programa está alinhado a outros processos corporativos, como gestão de riscos, compliance ou resposta a incidentes.",
+          "description": "Verifica se o programa de conscientização está alinhado a processos corporativos como gestão de riscos, compliance ou resposta a incidentes.",
+          "source": "Governança!D22",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.3",
+          "text": "Há um processo de melhoria contínua do programa de conscientização?",
+          "description": "Avalia se existe um processo formal de melhoria contínua do programa de conscientização em segurança da informação.",
+          "source": "Governança!D23",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "1.3.1",
+          "text": "Resultados das campanhas e treinamentos geram planos de ação?",
+          "description": "Verifica se os resultados das campanhas e treinamentos são analisados e geram planos de ação.",
+          "source": "Governança!D24",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.3.2",
+          "text": "Lições aprendidas são documentadas e reaproveitadas?",
+          "description": "Avalia se as lições aprendidas são documentadas e reaproveitadas para aprimorar o programa.",
+          "source": "Governança!D25",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.3.3",
+          "text": "O programa é revisado periodicamente quanto à sua efetividade?",
+          "description": "Verifica se o programa de conscientização é revisado periodicamente quanto à sua efetividade.",
+          "source": "Governança!D26",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.4",
+          "text": "Os papéis e responsabilidades do programa de conscientização estão definidos?",
+          "description": "Avalia se os papéis e responsabilidades do programa de conscientização estão claramente definidos.",
+          "source": "Governança!D27",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "1.4.1",
+          "text": "Existe um responsável formal pelo programa de conscientização em segurança da informação?",
+          "description": "Verifica se existe um responsável formal designado para coordenar o programa de conscientização em segurança da informação.",
+          "source": "Governança!D28",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.4.2",
+          "text": "As responsabilidades das áreas envolvidas (Segurança, RH, Comunicação, gestores) estão claramente definidas e comunicadas?",
+          "description": "Avalia se as responsabilidades das áreas envolvidas, como Segurança, RH, Comunicação e gestores, estão claramente definidas.",
+          "source": "Governança!D29",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "1.4.3",
+          "text": "Existe uma matriz RACI formalmente definida e documentada?",
+          "description": "Verifica se existe uma matriz RACI formalmente definida e documentada para o programa de conscientização.",
+          "source": "Governança!D30",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        }
+      ],
+      "validations": [
+        {
+          "range": "J11:K11 J18:K18 J23:K23 J27:K27",
+          "source": "Lista!$A$2:$A$6"
+        },
+        {
+          "range": "J24:K26 J12:K17 J19:K22 J28:K30",
+          "source": "Lista!$B$2:$B$3"
+        }
+      ],
+      "observation_fields": [
+        {
+          "code": "1.5",
+          "text": "Observações",
+          "description": null,
+          "source": "Governança!D32",
+          "requires_vendor_neutral_review": false
+        }
+      ]
+    },
+    {
+      "name": "Pessoas e Cultura",
+      "questions": [
+        {
+          "code": "2.1",
+          "text": "Os colaboradores demonstram consciência e comportamento seguro em segurança da informação?",
+          "description": "Avalia se os colaboradores demonstram consciência e adotam comportamentos seguros no dia a dia em relação à segurança da informação.",
+          "source": "Pessoas e Cultura!D11",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "2.1.1",
+          "text": "Os colaboradores demonstram conhecimento básico sobre segurança da informação, como phishing e engenharia social?",
+          "description": "Verifica se os colaboradores possuem conhecimento básico sobre ameaças como phishing e técnicas de engenharia social.",
+          "source": "Pessoas e Cultura!D12",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.1.2",
+          "text": "Os colaboradores adotam boas práticas de segurança no dia a dia, como cuidado com senhas e informações sensíveis?",
+          "description": "Avalia se os colaboradores aplicam boas práticas de segurança no cotidiano, como proteção de senhas e dados sensíveis.",
+          "source": "Pessoas e Cultura!D13",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.1.3",
+          "text": "Os colaboradores compreendem a importância da segurança da informação para o negócio?",
+          "description": "Verifica se os colaboradores compreendem o impacto da segurança da informação nos objetivos e resultados do negócio.",
+          "source": "Pessoas e Cultura!D14",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.1.4",
+          "text": "Os colaboradores sabem como agir diante de incidentes ou situações suspeitas de segurança da informação?",
+          "description": "Avalia se os colaboradores sabem identificar e reagir adequadamente diante de incidentes ou situações suspeitas.",
+          "source": "Pessoas e Cultura!D15",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.2",
+          "text": "Os colaboradores demonstram engajamento com o programa de conscientização?",
+          "description": "Avalia se os colaboradores participam ativamente de treinamentos, campanhas e ações do programa de conscientização.",
+          "source": "Pessoas e Cultura!D16",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "2.2.1",
+          "text": "Os colaboradores participam dos treinamentos de conscientização em segurança da informação?",
+          "description": "Verifica se os colaboradores completam os treinamentos de conscientização conforme cronograma definido pela organização.",
+          "source": "Pessoas e Cultura!D17",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.2.2",
+          "text": "Os colaboradores demonstram interesse e interação com campanhas e comunicações de conscientização?",
+          "description": "Avalia se os colaboradores demonstram interesse e engajamento com campanhas e comunicações de conscientização.",
+          "source": "Pessoas e Cultura!D18",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.3",
+          "text": "Existe uma cultura de reporte e comunicação em segurança da informação?",
+          "description": "Avalia se existe uma cultura organizacional que incentiva o reporte e a comunicação aberta sobre segurança da informação.",
+          "source": "Pessoas e Cultura!D19",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "2.3.1",
+          "text": "Os colaboradores sabem como e onde reportar e-mails suspeitos ou incidentes de segurança da informação?",
+          "description": "Verifica se os colaboradores conhecem os canais e procedimentos para reportar e-mails suspeitos ou incidentes.",
+          "source": "Pessoas e Cultura!D20",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.3.2",
+          "text": "Os colaboradores se sentem confortáveis para reportar possíveis incidentes sem receio de punição?",
+          "description": "Avalia se os colaboradores se sentem seguros para reportar incidentes sem receio de represálias ou punições.",
+          "source": "Pessoas e Cultura!D21",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.3.3",
+          "text": "O reporte de e-mails suspeitos e incidentes é incentivado pela organização?",
+          "description": "Verifica se a organização incentiva ativamente o reporte de e-mails suspeitos e incidentes de segurança.",
+          "source": "Pessoas e Cultura!D22",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.3.4",
+          "text": "A organização comunica de forma clara os canais e procedimentos de reporte?",
+          "description": "Avalia se a organização comunica de forma clara e acessível os canais e procedimentos de reporte de incidentes.",
+          "source": "Pessoas e Cultura!D23",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "2.3.5",
+          "text": "Há retorno ou comunicação aos colaboradores após o reporte de incidentes ou phishing?",
+          "description": "Verifica se os colaboradores recebem feedback ou comunicação após reportarem incidentes ou tentativas de phishing.",
+          "source": "Pessoas e Cultura!D24",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        }
+      ],
+      "validations": [
+        {
+          "range": "J11:K11 J16:K16 J19:K19",
+          "source": "Lista!$A$2:$A$6"
+        },
+        {
+          "range": "J12:K15 J17:K18 J20:K24",
+          "source": "Lista!$B$2:$B$3"
+        }
+      ],
+      "observation_fields": [
+        {
+          "code": "2.4",
+          "text": "Observações",
+          "description": null,
+          "source": "Pessoas e Cultura!D26",
+          "requires_vendor_neutral_review": false
+        }
+      ]
+    },
+    {
+      "name": "Gestão Técnica",
+      "questions": [
+        {
+          "code": "3.1",
+          "text": "A organização utiliza a pontuação de risco do KnowBe4 para gerir o risco humano?",
+          "description": "Avalia se a organização utiliza a pontuação de risco do KnowBe4 como instrumento para entender, priorizar e tratar o risco humano relacionado a comportamentos inseguros.",
+          "source": "Gestão Técnica!D11",
+          "requires_vendor_neutral_review": true,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "3.1.1",
+          "text": "Existe uma meta definida baseada na pontuação de risco, propensão ao phishing e aderencia aos treinamentos?",
+          "description": "Verifica se existe uma meta formal baseada na pontuação de risco do KnowBe4 definida como referência para monitorar o nível de risco da conta.",
+          "source": "Gestão Técnica!D12",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.1.2",
+          "text": "A pontuação de risco é utilizada para identificar usuários ou grupos com risco elevado?",
+          "description": "Avalia se a pontuação de risco é analisada para identificar usuários ou grupos que apresentam maior probabilidade de causar incidentes de segurança.",
+          "source": "Gestão Técnica!D13",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.1.3",
+          "text": "A organização acompanha a evolução da pontuação de risco humano ao longo do tempo?",
+          "description": "Verifica se a organização acompanha a evolução do risco humano ao longo do tempo, utilizando a pontuação do KnowBe4 para identificar tendências de melhoria ou deterioração.",
+          "source": "Gestão Técnica!D14",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.1.4",
+          "text": "Existem metas ou thresholds definidos para níveis aceitáveis de risco humano?",
+          "description": "Avalia se existem metas, limites ou níveis aceitáveis de risco humano definidos, utilizados como base para decisões e ações de conscientização.",
+          "source": "Gestão Técnica!D15",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2",
+          "text": "A organização realiza campanhas de phishing de forma recorrente e estruturada?",
+          "description": "Avalia se a organização executa campanhas de phishing simulado de forma contínua, estruturada e integrada ao programa de conscientização.",
+          "source": "Gestão Técnica!D16",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "3.2.1",
+          "text": "Existe um planejamento ou calendário para a execução das campanhas de phishing simulado?",
+          "description": "Verifica se existe planejamento prévio das campanhas de phishing, com definição de periodicidade, escopo e objetivos.",
+          "source": "Gestão Técnica!D17",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2.2",
+          "text": "As campanhas utilizam diferentes tipos de cenários de phishing (ex.: links, anexos, credenciais)?",
+          "description": "Avalia se as campanhas contemplam diferentes vetores de ataque de phishing, refletindo ameaças reais enfrentadas pela organização.",
+          "source": "Gestão Técnica!D18",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2.3",
+          "text": "O nível de complexidade das campanhas evolui ao longo do tempo conforme a maturidade dos usuários?",
+          "description": "Verifica se há evolução progressiva da complexidade das campanhas de phishing conforme a maturidade e o desempenho dos usuários.",
+          "source": "Gestão Técnica!D19",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2.4",
+          "text": "Os resultados das campanhas de phishing são analisados e utilizados para ajustes no programa de conscientização?",
+          "description": "Avalia se os resultados das campanhas de phishing são analisados e utilizados para aprimorar ações de conscientização e reduzir riscos.",
+          "source": "Gestão Técnica!D20",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2.5",
+          "text": "Existe treinamento ou ação educativa direcionada para usuários que falharam nas simulações de phishing?",
+          "description": "Verifica se usuários que falham nas simulações de phishing recebem treinamentos ou ações educativas direcionadas.",
+          "source": "Gestão Técnica!D21",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.2.6",
+          "text": "Existem campanhas de phishing automatizadas configuradas na plataforma KnowBe4?",
+          "description": "Avalia se a organização utiliza campanhas de phishing automatizadas na plataforma KnowBe4 para garantir recorrência e consistência.",
+          "source": "Gestão Técnica!D22",
+          "requires_vendor_neutral_review": true,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.3",
+          "text": "A organização realiza treinamentos de segurança da informação de forma estruturada e orientada ao risco?",
+          "description": "Avalia se os treinamentos de segurança da informação são conduzidos de forma planejada, recorrente e direcionada à redução do risco humano.",
+          "source": "Gestão Técnica!D23",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "3.3.1",
+          "text": "Existe um planejamento ou calendário para a execução das campanhas de treinamento?",
+          "description": "Verifica se existe um planejamento ou calendário definido para a execução das campanhas de treinamento de segurança da informação.",
+          "source": "Gestão Técnica!D24",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.3.2",
+          "text": "Os treinamentos são direcionados conforme o perfil, função ou nível de risco dos usuários?",
+          "description": "Avalia se os treinamentos são atribuídos considerando o perfil, a função ou o nível de risco dos usuários, evitando abordagens genéricas.",
+          "source": "Gestão Técnica!D25",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.3.3",
+          "text": "A organização acompanha a conclusão e o desempenho dos usuários nos treinamentos de segurança da informação?",
+          "description": "Verifica se a organização monitora a conclusão, o desempenho e a eficácia dos treinamentos realizados pelos usuários.",
+          "source": "Gestão Técnica!D26",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.3.4",
+          "text": "Existe treinamento de conscientização em segurança da informação para novos colaboradores como parte do processo de onboarding?",
+          "description": "Avalia se novos colaboradores recebem treinamento de conscientização em segurança da informação como parte do processo de integração (onboarding).",
+          "source": "Gestão Técnica!D27",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.3.5",
+          "text": "Existe treinamento específico sobre a Política de Segurança da Informação (PSI)?",
+          "description": "Verifica se existe treinamento específico voltado à Política de Segurança da Informação, garantindo que os colaboradores conheçam e compreendam suas diretrizes.",
+          "source": "Gestão Técnica!D28",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.4",
+          "text": "A organização gerencia usuários e grupos de forma estruturada na plataforma KnowBe4?",
+          "description": "Avalia se a organização realiza a gestão de usuários e grupos na plataforma KnowBe4 de forma estruturada, organizada e alinhada às necessidades do programa de conscientização.",
+          "source": "Gestão Técnica!D29",
+          "requires_vendor_neutral_review": true,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "3.4.1",
+          "text": "Os usuários estão corretamente cadastrados e sincronizados (ADSync) na plataforma KnowBe4?",
+          "description": "Verifica se os usuários estão corretamente cadastrados, atualizados e sincronizados com o diretório corporativo (ADSync), incluindo entradas, saídas e movimentações internas.",
+          "source": "Gestão Técnica!D30",
+          "requires_vendor_neutral_review": true,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.4.2",
+          "text": "As áreas estão segmentadas e dividadas em grupos?",
+          "description": "Avalia se as áreas da organização estão devidamente segmentadas e organizadas em grupos na plataforma.",
+          "source": "Gestão Técnica!D31",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.4.3",
+          "text": "A organização utiliza grupos inteligentes para segmentar os colaboradores (Risco Alto, Onboarding, Recorrente)?",
+          "description": "Verifica se a organização utiliza grupos inteligentes para segmentar colaboradores de forma dinâmica, com base em critérios como área, função ou risco.",
+          "source": "Gestão Técnica!D32",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "3.4.4",
+          "text": "Existe um grupo direcionado para lideranças?",
+          "description": "Avalia se existe um grupo específico direcionado às lideranças, permitindo ações de conscientização e phishing adequadas a esse perfil.",
+          "source": "Gestão Técnica!D33",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        }
+      ],
+      "validations": [
+        {
+          "range": "J11:K11 J16:K16 J23:K23 J29:K29",
+          "source": "Lista!$A$2:$A$6"
+        },
+        {
+          "range": "J12:K15 J17:K22 J24:K28 J30:K33",
+          "source": "Lista!$B$2:$B$3"
+        }
+      ],
+      "observation_fields": [
+        {
+          "code": "3.5",
+          "text": "Observações",
+          "description": null,
+          "source": "Gestão Técnica!D35",
+          "requires_vendor_neutral_review": false
+        }
+      ]
+    },
+    {
+      "name": "Métricas e Indicadores",
+      "questions": [
+        {
+          "code": "4.1",
+          "text": "A organização define e acompanha métricas do programa de conscientização?",
+          "description": "Avalia se a organização define e acompanha métricas para monitorar o desempenho e a efetividade do programa de conscientização.",
+          "source": "Métricas e Indicadores!D11",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "4.1.1",
+          "text": "Existem métricas definidas para avaliar a efetividade do programa de conscientização em segurança da informação?",
+          "description": "Verifica a existência de métricas formalmente definidas para avaliar a efetividade do programa de conscientização em segurança da informação.",
+          "source": "Métricas e Indicadores!D12",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.1.2",
+          "text": "As métricas são acompanhadas de forma periódica (ex.: mensal, trimestral)?",
+          "description": "Avalia se as métricas do programa são acompanhadas de forma periódica, com frequência definida.",
+          "source": "Métricas e Indicadores!D13",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.1.3",
+          "text": "Os indicadores são utilizados para apoiar decisões e ajustes no programa de conscientização?",
+          "description": "Verifica se os indicadores são utilizados como base para decisões e ajustes no programa de conscientização.",
+          "source": "Métricas e Indicadores!D14",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.2",
+          "text": "Existem métricas relacionadas a phishing?",
+          "description": "Avalia se a organização define métricas específicas relacionadas às campanhas de phishing.",
+          "source": "Métricas e Indicadores!D15",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "4.2.1",
+          "text": "A organização acompanha métricas de campanhas de phishing, como taxa de clique e taxa de reporte?",
+          "description": "Verifica se métricas de phishing, como taxa de clique e taxa de reporte, são monitoradas.",
+          "source": "Métricas e Indicadores!D16",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.2.2",
+          "text": "Os resultados de phishing são analisados por área, grupo ou perfil de usuário?",
+          "description": "Avalia se os resultados das campanhas de phishing são analisados por área, grupo ou perfil de usuário.",
+          "source": "Métricas e Indicadores!D17",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.2.3",
+          "text": "Existe acompanhamento da evolução das métricas de phishing ao longo do tempo?",
+          "description": "Verifica se há acompanhamento da evolução das métricas de phishing ao longo do tempo.",
+          "source": "Métricas e Indicadores!D18",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.3",
+          "text": "Existem métricas relacionadas a treinamentos?",
+          "description": "Avalia se a organização define métricas específicas relacionadas aos treinamentos de segurança da informação.",
+          "source": "Métricas e Indicadores!D19",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "4.3.1",
+          "text": "A organização acompanha a taxa de conclusão dos treinamentos de segurança da informação?",
+          "description": "Verifica se a taxa de conclusão dos treinamentos de segurança da informação é monitorada.",
+          "source": "Métricas e Indicadores!D20",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.3.2",
+          "text": "Existe monitoramento de desempenho ou aproveitamento nos treinamentos realizados?",
+          "description": "Avalia se existe monitoramento do desempenho ou aproveitamento dos usuários nos treinamentos realizados.",
+          "source": "Métricas e Indicadores!D21",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.3.3",
+          "text": "Os resultados dos treinamentos são utilizados para ajustes de conteúdo ou estratégia?",
+          "description": "Verifica se os resultados dos treinamentos são utilizados para ajustes de conteúdo ou estratégia do programa.",
+          "source": "Métricas e Indicadores!D22",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.4",
+          "text": "As partes interessadas estão envolvidas no programa?",
+          "description": "Avalia se métricas relacionadas a treinamentos são utilizadas para medir a efetividade do aprendizado.",
+          "source": "Métricas e Indicadores!D23",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Não",
+            "Parcial",
+            "Mediano",
+            "Majoritariamente",
+            "Completo"
+          ]
+        },
+        {
+          "code": "4.4.1",
+          "text": "Os indicadores do programa são consolidados em relatórios ou dashboards?",
+          "description": "Verifica se os indicadores do programa são consolidados em relatórios ou dashboards.",
+          "source": "Métricas e Indicadores!D24",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.4.2",
+          "text": "As métricas são compartilhadas com a liderança ou partes interessadas?",
+          "description": "Avalia se as métricas do programa são compartilhadas com a liderança ou partes interessadas.",
+          "source": "Métricas e Indicadores!D25",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        },
+        {
+          "code": "4.4.3",
+          "text": "Os indicadores apoiam a demonstração de evolução e valor do programa de conscientização?",
+          "description": "Verifica se os indicadores apoiam a demonstração da evolução e do valor do programa de conscientização ao longo do tempo.",
+          "source": "Métricas e Indicadores!D26",
+          "requires_vendor_neutral_review": false,
+          "response_options": [
+            "Sim",
+            "Não"
+          ]
+        }
+      ],
+      "validations": [
+        {
+          "range": "J11:K11 J15:K15 J19:K19 J23:K23",
+          "source": "Lista!$A$2:$A$6"
+        },
+        {
+          "range": "J12:K14 J20:K22 J16:K18 J24:K26",
+          "source": "Lista!$B$2:$B$3"
+        }
+      ],
+      "observation_fields": [
+        {
+          "code": "4.5",
+          "text": "Observações",
+          "description": null,
+          "source": "Métricas e Indicadores!D28",
+          "requires_vendor_neutral_review": false
+        }
+      ]
+    }
+  ],
+  "response_lists": [
+    [
+      "Respostas",
+      "Sim ou Não"
+    ],
+    [
+      "Não",
+      "Sim"
+    ],
+    [
+      "Parcial",
+      "Não"
+    ],
+    [
+      "Mediano",
+      null
+    ],
+    [
+      "Majoritariamente",
+      null
+    ],
+    [
+      "Completo",
+      null
+    ]
+  ],
+  "validation_extraction": "Original XLSX XML x14 dataValidation; question J-row mapped to Lista A2:A6 or B2:B3"
+}

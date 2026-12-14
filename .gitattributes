@@ -1,0 +1,3 @@
+* text=auto eol=lf
+backend/app/modules/framework_library/content/** -text
+biblioteca/** -text
